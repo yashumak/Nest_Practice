@@ -1,0 +1,24 @@
+desktop.ini
+
+# backend_api generated files
+/backend_api/node_modules/
+/backend_api/dist/
+/backend_api/coverage/
+/backend_api/.nyc_output/
+/backend_api/.env
+/backend_api/.env.*
+!/backend_api/.env.example
+
+# Nest_api generated files
+/Nest_api/node_modules/
+/Nest_api/dist/
+/Nest_api/coverage/
+/Nest_api/.nyc_output/
+/Nest_api/.env
+/Nest_api/.env.*
+!/Nest_api/.env.example
+
+# Shared local artifacts
+.DS_Store
+*.log
+*.tsbuildinfo
